@@ -17,7 +17,7 @@
 | Category | **Exposition** (20% share; committee decision identifies the first satisfactory exposition) |
 | Current Pilot Register Status | Solution: blank · Lean: blank · Exposition: blank (`problems/mathdb-pilot.md` at `f6ef7124…`). Catalog separately records `Lean proof: Yes` (PR `#5624`). |
 | Contributor | `@haoruilee` (GitHub) — **Exposition author/editor only** (no Solution or Lean contribution claimed) |
-| MathDB Profile | `[TODO: insert confirmed MathDB profile URL after login]` |
+| MathDB Profile | *Enter `@haoruilee`'s live MathDB profile URL after browser login* |
 | Immutable Material Link | `https://github.com/haoruilee/jsp-000001-exposition/blob/9aea06479fc734d83189bf11a6f10ba38b526a81/EXPOSITION.md` (Release [`v1.0.0`](https://github.com/haoruilee/jsp-000001-exposition/releases/tag/v1.0.0), `immutable: true`, `published_at: 2026-12-25T01:29:12Z`) |
 | Main Document | `EXPOSITION.md` (SHA-256: `e2408c2a238df62a306743099dfd4a4ad7ec2fa6574c320a3dfae9cbbea831f2`) |
 | Integrity / Source Log | `SOURCES.md` |
@@ -41,7 +41,7 @@ The article includes:
 - Full summary of independent kernel verification logs (`drew/grh/` updated 2026-11-27; `drew/shortgrh/` updated 2026-12-24 with the two-machine clean-rebuild re-run and Schoenfeld bound; Lean FRO / Mathlib Initiative joint statement of 2026-11-21; `Robin1984` arithmetic consequences).
 - Explicit separation of machine-verified claims from ongoing human peer review, scope exclusions (Dedekind/Hecke/general automorphic $L$-functions and ERH are not checked), Alpöge’s `remark.pdf` caveats (footnotes 2 and 4), the benign Lean `v4.33.1` `LocModel.olean` non-determinism, and full AI-assistance disclosure.
 
-**Immutable version:** `[INSERT RELEASE URL, 40-CHAR COMMIT SHA, AND SHA-256]`
+**Immutable version:** [`v1.0.0`](https://github.com/haoruilee/jsp-000001-exposition/releases/tag/v1.0.0) (`immutable: true`, commit `9aea06479fc734d83189bf11a6f10ba38b526a81`, published `2026-12-25T01:29:12Z`) — [`EXPOSITION.md`](https://github.com/haoruilee/jsp-000001-exposition/blob/9aea06479fc734d83189bf11a6f10ba38b526a81/EXPOSITION.md) (SHA-256: `e2408c2a238df62a306743099dfd4a4ad7ec2fa6574c320a3dfae9cbbea831f2`)
 **License:** CC BY 4.0 (original expository prose and diagram only; quoted Lean code and referenced works remain under their respective licenses).
 
 ---
@@ -61,16 +61,16 @@ The article includes:
 - 汇总 **独立内核与社区验证记录**（Lean FRO / Mathlib Initiative 2026-11-21 联合声明、`drew/grh/` 至 2026-11-27、`drew/shortgrh/` 至 2026-12-24 双机净重编复验及 Schoenfeld 显式界、`Robin1984` 算术推论）。
 - 严格区分**已获机器验证的陈述**与**尚待说明/超出范围的部分**（未涵盖 Dedekind/Hecke/一般自守 $L$-函数与 ERH；人类专家完整阅读与理解仍在进行中；如实记录 `remark.pdf` 脚注 2 与脚注 4、`LocModel.olean` 的 Lean `v4.33.1` 良性非确定性以及 AI 辅助披露）。
 
-**固定版本链接：** `[填入 GitHub Release URL、40 位 commit SHA 及 SHA-256]`
+**固定版本链接：** [`v1.0.0`](https://github.com/haoruilee/jsp-000001-exposition/releases/tag/v1.0.0)（`immutable: true`，提交 `9aea06479fc734d83189bf11a6f10ba38b526a81`，发布时间 `2026-12-25T01:29:12Z`）— [`EXPOSITION.md`](https://github.com/haoruilee/jsp-000001-exposition/blob/9aea06479fc734d83189bf11a6f10ba38b526a81/EXPOSITION.md)（SHA-256：`e2408c2a238df62a306743099dfd4a4ad7ec2fa6574c320a3dfae9cbbea831f2`）
 **许可协议：** CC BY 4.0（仅覆盖原创阐释文字与图表；引用的 Lean 代码与参考文献保留原许可）。
 
 ---
 
 ## 4. Manual Pre-Submission Checklist for `@haoruilee`
 
-1. Review `EXPOSITION.md`, `SOURCES.md`, and `LICENSE` locally for tone and completeness.
-2. When ready to publish, create a **public GitHub repository** (e.g. `haoruilee/jsp-000001-exposition`), commit these files, create an **immutable release tag** (e.g. `v1.0.0`), and record its 40-character commit SHA and `sha256sum EXPOSITION.md SOURCES.md`.
-3. Fill the `[TODO]` fields above (MathDB profile URL, immutable GitHub release link, commit SHA, SHA-256).
+1. Complete `@haoruilee`'s human editorial review of `EXPOSITION.md`, `SOURCES.md`, and `LICENSE` (release `v1.0.0`, `immutable: true`, is already published at `9aea06479fc734d83189bf11a6f10ba38b526a81`).
+2. Confirm with organizers (`thejustinsunprize@hejustinsun.com` / MathDB) whether the pilot is active (repo `problems/mathdb-pilot.json` still shows `rollout.status: "prepared"` with `effective_at: null`).
+3. Log in to MathDB and fill `@haoruilee`'s live MathDB profile URL at submission time.
 4. In a regular browser, open <https://mathdb.com/p/315854/riemann-hypothesis> (passing Cloudflare interactively), upload/submit the Exposition material using the English/Chinese summary above, and contact the MathDB admin requesting assessment and recommendation for the `JSP-000001` Exposition track (20%).
 5. Wait for MathDB’s official review/recommendation and submission to `TheJustinSunPrize/awards` (do **not** open a direct `[Claim Reward]` GitHub issue yourself). Keep private identity/payment details strictly for official email (`@hejustinsun.com` / MathDB official mailbox).
 6. Note on Lean gate: remember that JSP’s `docs/award-process-mathdb.md` allows accepted Expositions to enter public review before Lean registration, while announcement and payment wait for confirmed complete Lean verification (MathDB verification or explicit adoption of external records such as `drew/grh/` / `drew/shortgrh/`).
